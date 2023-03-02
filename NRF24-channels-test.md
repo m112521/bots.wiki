@@ -1,6 +1,6 @@
 Channels tested separately (one at a time) 
 ``` c++
-// The following settings remained permanent
+// The following settings remained constant
 radio.setDataRate (RF24_1MBPS); 
 radio.setPALevel (RF24_PA_HIGH);
 radio.openWritingPipe (0x1234567890LL);  
